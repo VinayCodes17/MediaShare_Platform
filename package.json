@@ -1,0 +1,13 @@
+{
+  "name": "mediashare",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MediaShare monorepo: modular monolith API and web app",
+  "workspaces": [
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w api",
+    "start": "npm run start -w api"
+  }
+}
